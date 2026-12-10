@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#eaf3fb"><title>Prayag Sharma | HTML & JavaScript Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{--ink:#34445b;--muted:#7b8798;--line:#dce6ef;--blue:#e8f2fb;--lav:#eeeafb;--cream:#fffaf0;--peach:#faeee7;--white:#fff;}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 8% 8%,#e3effa 0,transparent 38%),radial-gradient(ellipse at 92% 18%,#eee8fb 0,transparent 34%),linear-gradient(135deg,#f8fbfd,#fffaf3);}
+.wrap{width:min(1080px,calc(100% - 40px));margin:auto;padding:58px 0 30px}.hero{text-align:center;padding:34px 20px 42px;position:relative}.eyebrow{display:inline-block;padding:8px 14px;border:1px solid #d9e4ef;border-radius:99px;background:#ffffffa8;color:#71839a;font-size:11px;letter-spacing:2px;text-transform:uppercase}.hero h1{font:700 clamp(38px,7vw,64px)/1.08 'Playfair Display',serif;letter-spacing:1px;margin:22px 0 12px;color:#40536c}.hero p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}.rule{height:1px;width:76px;background:#cbd9e8;margin:25px auto 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin:8px 2px 20px;gap:12px}.section-head h2{font:600 22px 'Playfair Display',serif;margin:0}.section-head span{font-size:12px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{position:relative;display:flex;flex-direction:column;min-height:190px;padding:21px 21px 18px;text-decoration:none;color:inherit;background:#ffffffb8;border:1px solid var(--line);border-radius:17px;box-shadow:0 5px 18px #536b8510;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;overflow:hidden}.card:nth-child(4n+2){background:linear-gradient(145deg,#fff,#f8f6ff)}.card:nth-child(4n+3){background:linear-gradient(145deg,#fff,#fffaf3)}.card:hover{transform:translateY(-5px);border-color:#b8cce0;box-shadow:0 13px 28px #536b8519}.number{font-size:11px;letter-spacing:1.4px;color:#94a4b7;font-weight:700}.card-icon{position:absolute;right:20px;top:17px;width:36px;height:36px;border-radius:12px;background:#eaf2fa;color:#728ba8;display:grid;place-items:center;font-size:18px}.card:nth-child(3n+2) .card-icon{background:#f0ecfb;color:#9488b9}.card:nth-child(3n) .card-icon{background:#fbf0e8;color:#c59a7e}.card-title{font-weight:600;font-size:17px;margin-top:24px}.card-desc{font-size:12px;color:var(--muted);margin-top:7px}.open{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:18px;font-size:12px;font-weight:600;color:#718aa6}.open span{font-size:17px}.footer{text-align:center;padding:34px 0 8px;color:#9aa5b2;font-size:12px}.footer b{color:#8197ad;font-weight:600}@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding-top:30px}}@media(max-width:480px){.grid{grid-template-columns:1fr}.card{min-height:165px}.section-head{align-items:start;flex-direction:column}.hero{padding-top:24px}}
+</style></head><body><main class="wrap"><header class="hero"><span class="eyebrow">HTML · JavaScript · Practical Portfolio</span><h1>PRAYAG SHARMA</h1><p>Welcome to my workspace.<br>Explore my collection of HTML &amp; JavaScript assignments.</p><div class="rule"></div></header><div class="section-head"><h2>My Assignments</h2><span>13 practicals · Select a card to begin</span></div><section class="grid" aria-label="Assignments">
+      <a class="card" href="Armstrong Number.html" aria-label="Open Armstrong Number">
+        <span class="number">01</span><span class="card-icon">✦</span>
+        <span class="card-title">Armstrong Number</span><span class="card-desc">Number logic</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="Ass13.html" aria-label="Open Number Pattern">
+        <span class="number">02</span><span class="card-icon">⌘</span>
+        <span class="card-title">Number Pattern</span><span class="card-desc">Pattern generation</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="Assign5.html" aria-label="Open Three Lowest & Highest Numbers">
+        <span class="number">03</span><span class="card-icon">◈</span>
+        <span class="card-title">Three Lowest & Highest Numbers</span><span class="card-desc">Sorting and number comparison</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="assignment10.html" aria-label="Open MAT / DOG">
+        <span class="number">04</span><span class="card-icon">✿</span>
+        <span class="card-title">MAT / DOG</span><span class="card-desc">JavaScript practical</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="chess.html" aria-label="Open Chess Board Layout">
+        <span class="number">05</span><span class="card-icon">▦</span>
+        <span class="card-title">Chess Board Layout</span><span class="card-desc">HTML layout practical</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="assignment6.html" aria-label="Open Alphabetical Sort">
+        <span class="number">06</span><span class="card-icon">↗</span>
+        <span class="card-title">Alphabetical Sort</span><span class="card-desc">String sorting</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="ASSIGNMENT7.HTML" aria-label="Open Password Checker">
+        <span class="number">07</span><span class="card-icon">♡</span>
+        <span class="card-title">Password Checker</span><span class="card-desc">Password validation</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="assignment8.html" aria-label="Open Style Customizer">
+        <span class="number">08</span><span class="card-icon">✧</span>
+        <span class="card-title">Style Customizer</span><span class="card-desc">Dynamic styling</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="assignment9.html" aria-label="Open Student Form">
+        <span class="number">09</span><span class="card-icon">☷</span>
+        <span class="card-title">Student Form</span><span class="card-desc">Form practical</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="studenttable.html" aria-label="Open Student Details">
+        <span class="number">10</span><span class="card-icon">▤</span>
+        <span class="card-title">Student Details</span><span class="card-desc">HTML table practical</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="ASSIGNMENT12.HTML" aria-label="Open Mouse Events">
+        <span class="number">11</span><span class="card-icon">✺</span>
+        <span class="card-title">Mouse Events</span><span class="card-desc">Interactive mouse events</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="leapyear.html" aria-label="Open Leap Year Checker">
+        <span class="number">12</span><span class="card-icon">☼</span>
+        <span class="card-title">Leap Year Checker</span><span class="card-desc">Date and number logic</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" href="assignment11.html" aria-label="Open Student / Form Practical">
+        <span class="number">13</span><span class="card-icon">⌁</span>
+        <span class="card-title">Student / Form Practical</span><span class="card-desc">JavaScript practical</span>
+        <span class="open">Open assignment <span aria-hidden="true">↗</span></span>
+      </a>
+</section><footer class="footer">Made with <span style="color:#d7a6ae">♥</span> by <b>Prayag Sharma</b></footer></main></body></html>
